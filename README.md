@@ -1,7 +1,7 @@
-# Implantação Completa de Aplicação Web com Kubernetes
+# Implantação de Aplicação Web com Kubernetes
 
 **Resumo**
-Este repositório contém uma implantação completa de aplicação web com  kubernetes.
+Este repositório contém uma implantação completa de aplicação web com kubernetes.
 
 ---
 
