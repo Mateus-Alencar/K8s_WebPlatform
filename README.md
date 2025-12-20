@@ -24,7 +24,7 @@ k8s/
 
 ## Pré-requisitos
 
-- `kubectl` instalado e configurado apontando para um cluster (minikube, kind, k3s, AKS, EKS, GKE, etc.).
+- `kubectl` instalado e configurado apontando para um cluster (minikube, kind, k3s, AKS, etc.).
 - Permissões para criar Namespaces, Deployments e Services no cluster.
 
 ---
@@ -74,7 +74,7 @@ kubectl delete namespace web-server
 
 ---
 
-## Conteúdo dos arquivos (manifests)
+## Conteúdo dos arquivos
 
 ### namespace.yaml
 
@@ -98,8 +98,7 @@ data:
   index.html: |
     <html>
       <body>
-        <h1>Olá, Kubernetes — Aula</h1>
-        <p>Versão: v1</p>
+        <h1>Hello world!</h1>
       </body>
     </html>
 ```
@@ -117,7 +116,7 @@ metadata:
   namespace: web-server
 type: Opaque                  # Tipo de Secret padrão no Kubernetes;
 stringData:                   # Campo que permite escrever valores em texto puro;
-  APP_PASSWORD: "minha-senha"
+  APP_PASSWORD: "password-senha"
 ```
 
 

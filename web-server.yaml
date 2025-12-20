@@ -7,8 +7,7 @@ data:
   index.html: |
     <html>
       <body>
-        <h1>Olá, Kubernetes — Aula</h1>
-        <p>Versão: v1</p>
+        <h1>Hello world!</h1>
       </body>
     </html>
 
